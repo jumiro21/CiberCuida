@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CiberCuida</string>
+    <string name="app_lema">Ciberseguridad para todos</string>
+
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_servicios">Servicios</string>
+    <string name="nav_planes">Planes</string>
+    <string name="nav_carrito">Carrito</string>
+    <string name="nav_mas">Más</string>
+
+    <string name="whatsapp_numero">+504 3263-4343</string>
+    <string name="whatsapp_url">https://wa.me/50432634343</string>
+    <string name="correo">cibercuida.hn@gmail.com</string>
+    <string name="ubicacion">Tegucigalpa, Honduras</string>
+    <string name="horario">Lunes a viernes, 8:00 a. m. a 5:00 p. m.</string>
+
+    <string name="facebook_url">https://www.facebook.com/share/1G9n6kUY6G/?mibextid=wwXIfr</string>
+    <string name="instagram_url">https://www.instagram.com/cibercuida?dmpr=NXB3ZzlvNXA3NDZn</string>
+    <string name="tiktok_url">https://www.tiktok.com/@cibercuida0?_r=1&amp;_t=ZS-9Bi3aO38IDf</string>
+
+    <string name="carrito_vacio">Tu carrito está vacío</string>
+    <string name="agregar_carrito">Agregar al carrito</string>
+    <string name="ver_carrito">Ver carrito</string>
+    <string name="ver_mas">Ver más</string>
+    <string name="consultar_whatsapp">Consultar por WhatsApp</string>
+</resources>

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.CiberCuida" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorPrimaryContainer">@color/menta</item>
+        <item name="colorOnPrimaryContainer">@color/tinta</item>
+        <item name="colorSecondary">@color/verde_logo</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="colorSecondaryContainer">@color/menta</item>
+        <item name="colorOnSecondaryContainer">@color/tinta</item>
+        <item name="colorSurface">@color/blanco</item>
+        <item name="colorOnSurface">@color/tinta</item>
+        <item name="colorSurfaceVariant">@color/menta</item>
+        <item name="colorOnSurfaceVariant">@color/texto_cuerpo</item>
+        <item name="colorOutline">@color/borde</item>
+        <item name="colorError">@color/alerta</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/blanco</item>
+        <item name="android:navigationBarColor">@color/blanco</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:fontFamily">@font/instrument_regular</item>
+    </style>
+
+    <!-- Tipografía -->
+    <style name="TextoHero">
+        <item name="android:fontFamily">@font/bricolage_bold</item>
+        <item name="android:textSize">31sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextoTitulo">
+        <item name="android:fontFamily">@font/bricolage_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="TextoSubtitulo">
+        <item name="android:fontFamily">@font/bricolage_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:lineSpacingExtra">1dp</item>
+    </style>
+
+    <style name="TextoEyebrow">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/verde</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.14</item>
+    </style>
+
+    <style name="TextoCuerpo">
+        <item name="android:fontFamily">@font/instrument_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/texto_cuerpo</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+
+    <style name="TextoCuerpoChico">
+        <item name="android:fontFamily">@font/instrument_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <style name="TextoNota">
+        <item name="android:fontFamily">@font/instrument_regular</item>
+        <item name="android:textSize">11.5sp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="TextoChip">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:textColor">@color/verde_oscuro</item>
+    </style>
+
+    <style name="TextoPrecio">
+        <item name="android:fontFamily">@font/bricolage_extrabold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextoPrecioPeriodo">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+    </style>
+
+    <!-- Botones -->
+    <style name="BotonPrimario" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="backgroundTint">@color/verde</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconTint">@color/blanco</item>
+        <item name="iconPadding">8dp</item>
+    </style>
+
+    <style name="BotonSecundario" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/verde</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="strokeColor">@color/verde</item>
+        <item name="strokeWidth">1.4dp</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconTint">@color/verde</item>
+        <item name="iconPadding">8dp</item>
+    </style>
+
+    <style name="BotonClaro" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/verde_oscuro</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconTint">@color/verde</item>
+        <item name="iconPadding">8dp</item>
+    </style>
+
+    <style name="BotonChico" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="backgroundTint">@color/verde</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="BotonChicoOutline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/verde</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="strokeColor">@color/verde</item>
+        <item name="strokeWidth">1.3dp</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Tarjetas -->
+    <style name="Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardBackgroundColor">@color/blanco</item>
+    </style>
+
+    <style name="TarjetaMenta" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">@color/menta</item>
+    </style>
+
+    <style name="ShapeAppearance.CiberCuida.Foto" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="ShapeAppearance.CiberCuida.Tarjeta" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+
+    <style name="Widget.CiberCuida.Nav" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/selector_nav</item>
+        <item name="itemTextColor">@color/selector_nav</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="elevation">0dp</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.CiberCuida.NavIndicador</item>
+        <item name="itemTextAppearanceActive">@style/TextoNavActivo</item>
+        <item name="itemTextAppearanceInactive">@style/TextoNav</item>
+    </style>
+
+    <style name="Widget.CiberCuida.NavIndicador" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/menta</item>
+    </style>
+
+    <style name="TextoNav" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">10.5sp</item>
+    </style>
+
+    <style name="TextoNavActivo" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextoChipMenta" parent="Widget.Material3.Chip.Assist">
+        <item name="android:textAppearance">@style/TextoChip</item>
+        <item name="chipBackgroundColor">@color/menta</item>
+        <item name="chipStrokeColor">@color/borde</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipIconVisible">false</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style>
+
+</resources>

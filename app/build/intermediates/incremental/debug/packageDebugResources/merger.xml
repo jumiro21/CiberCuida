@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3" xmlns:tools="http://schemas.android.com/tools"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res"><file name="selector_nav" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\color\selector_nav.xml" qualifiers="" type="color"/><file name="bg_campo" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\bg_campo.xml" qualifiers="" type="drawable"/><file name="bg_circulo_menta" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\bg_circulo_menta.xml" qualifiers="" type="drawable"/><file name="bg_hero" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\bg_hero.xml" qualifiers="" type="drawable"/><file name="bg_pildora_blanca" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\bg_pildora_blanca.xml" qualifiers="" type="drawable"/><file name="bg_pildora_menta" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\bg_pildora_menta.xml" qualifiers="" type="drawable"/><file name="bg_pildora_verde" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\bg_pildora_verde.xml" qualifiers="" type="drawable"/><file name="familia_hero" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\familia_hero.webp" qualifiers="" type="drawable"/><file name="familia_laptop" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\familia_laptop.jpg" qualifiers="" type="drawable"/><file name="ic_agregar" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_agregar.xml" qualifiers="" type="drawable"/><file name="ic_alerta" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_alerta.xml" qualifiers="" type="drawable"/><file name="ic_ayuda" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_ayuda.xml" qualifiers="" type="drawable"/><file name="ic_bombilla" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_bombilla.xml" qualifiers="" type="drawable"/><file name="ic_candado" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_candado.xml" qualifiers="" type="drawable"/><file name="ic_carrito" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_carrito.xml" qualifiers="" type="drawable"/><file name="ic_cerrar" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_cerrar.xml" qualifiers="" type="drawable"/><file name="ic_chat" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_chat.xml" qualifiers="" type="drawable"/><file name="ic_check" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_check.xml" qualifiers="" type="drawable"/><file name="ic_chevron" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_chevron.xml" qualifiers="" type="drawable"/><file name="ic_correo" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_correo.xml" qualifiers="" type="drawable"/><file name="ic_eliminar" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_eliminar.xml" qualifiers="" type="drawable"/><file name="ic_empresa" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_empresa.xml" qualifiers="" type="drawable"/><file name="ic_enlace" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_enlace.xml" qualifiers="" type="drawable"/><file name="ic_enviar" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_enviar.xml" qualifiers="" type="drawable"/><file name="ic_escudo_lleno" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_escudo_lleno.xml" qualifiers="" type="drawable"/><file name="ic_estrella" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_estrella.xml" qualifiers="" type="drawable"/><file name="ic_facebook" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_facebook.xml" qualifiers="" type="drawable"/><file name="ic_flecha" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_flecha.xml" qualifiers="" type="drawable"/><file name="ic_grupo" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_grupo.xml" qualifiers="" type="drawable"/><file name="ic_inicio" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_inicio.xml" qualifiers="" type="drawable"/><file name="ic_instagram" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_instagram.xml" qualifiers="" type="drawable"/><file name="ic_launcher_foreground" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="ic_marca" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_marca.xml" qualifiers="" type="drawable"/><file name="ic_mas" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_mas.xml" qualifiers="" type="drawable"/><file name="ic_persona" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_persona.xml" qualifiers="" type="drawable"/><file name="ic_planes" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_planes.xml" qualifiers="" type="drawable"/><file name="ic_quitar" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_quitar.xml" qualifiers="" type="drawable"/><file name="ic_reloj" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_reloj.xml" qualifiers="" type="drawable"/><file name="ic_servicios" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_servicios.xml" qualifiers="" type="drawable"/><file name="ic_telefono" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_telefono.xml" qualifiers="" type="drawable"/><file name="ic_tiktok" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_tiktok.xml" qualifiers="" type="drawable"/><file name="ic_ubicacion" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_ubicacion.xml" qualifiers="" type="drawable"/><file name="ic_whatsapp" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_whatsapp.xml" qualifiers="" type="drawable"/><file name="ic_wifi" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\ic_wifi.xml" qualifiers="" type="drawable"/><file name="logo_cibercuida" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\logo_cibercuida.jpg" qualifiers="" type="drawable"/><file name="telefono_estafa" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\drawable\telefono_estafa.jpg" qualifiers="" type="drawable"/><file name="bricolage_bold" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\font\bricolage_bold.ttf" qualifiers="" type="font"/><file name="bricolage_extrabold" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\font\bricolage_extrabold.ttf" qualifiers="" type="font"/><file name="bricolage_regular" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\font\bricolage_regular.ttf" qualifiers="" type="font"/><file name="bricolage_semibold" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\font\bricolage_semibold.ttf" qualifiers="" type="font"/><file name="instrument_medium" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\font\instrument_medium.ttf" qualifiers="" type="font"/><file name="instrument_regular" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\font\instrument_regular.ttf" qualifiers="" type="font"/><file name="activity_main" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file name="barra_superior" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\barra_superior.xml" qualifiers="" type="layout"/><file name="dialog_checkout" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\dialog_checkout.xml" qualifiers="" type="layout"/><file name="fragment_carrito" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_carrito.xml" qualifiers="" type="layout"/><file name="fragment_consejos" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_consejos.xml" qualifiers="" type="layout"/><file name="fragment_contacto" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_contacto.xml" qualifiers="" type="layout"/><file name="fragment_faq" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_faq.xml" qualifiers="" type="layout"/><file name="fragment_inicio" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_inicio.xml" qualifiers="" type="layout"/><file name="fragment_mas" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_mas.xml" qualifiers="" type="layout"/><file name="fragment_nosotros" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_nosotros.xml" qualifiers="" type="layout"/><file name="fragment_planes" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_planes.xml" qualifiers="" type="layout"/><file name="fragment_servicios" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_servicios.xml" qualifiers="" type="layout"/><file name="fragment_talleres" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\fragment_talleres.xml" qualifiers="" type="layout"/><file name="item_carrito" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\item_carrito.xml" qualifiers="" type="layout"/><file name="item_faq" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\item_faq.xml" qualifiers="" type="layout"/><file name="item_plan" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\layout\item_plan.xml" qualifiers="" type="layout"/><file name="menu_navegacion" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\menu\menu_navegacion.xml" qualifiers="" type="menu"/><file name="ic_launcher" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-hdpi\ic_launcher.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-hdpi\ic_launcher_round.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-mdpi\ic_launcher.png" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-mdpi\ic_launcher_round.png" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-xhdpi\ic_launcher.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-xhdpi\ic_launcher_round.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-xxhdpi\ic_launcher.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-xxhdpi\ic_launcher_round.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\mipmap-xxxhdpi\ic_launcher_round.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\values\colors.xml" qualifiers=""><color name="blanco">#FFFFFFFF</color><color name="negro">#FF000000</color><color name="verde">#FF1E854A</color><color name="verde_oscuro">#FF146B3B</color><color name="verde_logo">#FF2E9F6B</color><color name="menta">#FFE9F7EF</color><color name="menta_fuerte">#FFD6EFE1</color><color name="tinta">#FF0A1A2F</color><color name="texto_cuerpo">#FF3C4A45</color><color name="texto_suave">#FF6B7C76</color><color name="fondo">#FFF5F8F6</color><color name="borde">#FFDCE8E2</color><color name="alerta">#FFC0392B</color><color name="dorado">#FFF2B01E</color><color name="whatsapp">#FF25D366</color><color name="facebook">#FF1877F2</color><color name="instagram">#FFE1306C</color><color name="tiktok">#FF010101</color><color name="blanco_90">#E6FFFFFF</color><color name="blanco_15">#26FFFFFF</color></file><file path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">CiberCuida</string><string name="app_lema">Ciberseguridad para todos</string><string name="nav_inicio">Inicio</string><string name="nav_servicios">Servicios</string><string name="nav_planes">Planes</string><string name="nav_carrito">Carrito</string><string name="nav_mas">Más</string><string name="whatsapp_numero">+504 3263-4343</string><string name="whatsapp_url">https://wa.me/50432634343</string><string name="correo">cibercuida.hn@gmail.com</string><string name="ubicacion">Tegucigalpa, Honduras</string><string name="horario">Lunes a viernes, 8:00 a. m. a 5:00 p. m.</string><string name="facebook_url">https://www.facebook.com/share/1G9n6kUY6G/?mibextid=wwXIfr</string><string name="instagram_url">https://www.instagram.com/cibercuida?dmpr=NXB3ZzlvNXA3NDZn</string><string name="tiktok_url">https://www.tiktok.com/@cibercuida0?_r=1&amp;_t=ZS-9Bi3aO38IDf</string><string name="carrito_vacio">Tu carrito está vacío</string><string name="agregar_carrito">Agregar al carrito</string><string name="ver_carrito">Ver carrito</string><string name="ver_mas">Ver más</string><string name="consultar_whatsapp">Consultar por WhatsApp</string></file><file path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.CiberCuida" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorPrimaryContainer">@color/menta</item>
+        <item name="colorOnPrimaryContainer">@color/tinta</item>
+        <item name="colorSecondary">@color/verde_logo</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="colorSecondaryContainer">@color/menta</item>
+        <item name="colorOnSecondaryContainer">@color/tinta</item>
+        <item name="colorSurface">@color/blanco</item>
+        <item name="colorOnSurface">@color/tinta</item>
+        <item name="colorSurfaceVariant">@color/menta</item>
+        <item name="colorOnSurfaceVariant">@color/texto_cuerpo</item>
+        <item name="colorOutline">@color/borde</item>
+        <item name="colorError">@color/alerta</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/blanco</item>
+        <item name="android:navigationBarColor">@color/blanco</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:fontFamily">@font/instrument_regular</item>
+    </style><style name="TextoHero">
+        <item name="android:fontFamily">@font/bricolage_bold</item>
+        <item name="android:textSize">31sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style><style name="TextoTitulo">
+        <item name="android:fontFamily">@font/bricolage_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style><style name="TextoSubtitulo">
+        <item name="android:fontFamily">@font/bricolage_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:lineSpacingExtra">1dp</item>
+    </style><style name="TextoEyebrow">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/verde</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.14</item>
+    </style><style name="TextoCuerpo">
+        <item name="android:fontFamily">@font/instrument_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/texto_cuerpo</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style><style name="TextoCuerpoChico">
+        <item name="android:fontFamily">@font/instrument_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style><style name="TextoNota">
+        <item name="android:fontFamily">@font/instrument_regular</item>
+        <item name="android:textSize">11.5sp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style><style name="TextoChip">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:textColor">@color/verde_oscuro</item>
+    </style><style name="TextoPrecio">
+        <item name="android:fontFamily">@font/bricolage_extrabold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style><style name="TextoPrecioPeriodo">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/texto_suave</item>
+    </style><style name="BotonPrimario" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="backgroundTint">@color/verde</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconTint">@color/blanco</item>
+        <item name="iconPadding">8dp</item>
+    </style><style name="BotonSecundario" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/verde</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="strokeColor">@color/verde</item>
+        <item name="strokeWidth">1.4dp</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconTint">@color/verde</item>
+        <item name="iconPadding">8dp</item>
+    </style><style name="BotonClaro" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/verde_oscuro</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconTint">@color/verde</item>
+        <item name="iconPadding">8dp</item>
+    </style><style name="BotonChico" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="backgroundTint">@color/verde</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style><style name="BotonChicoOutline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/verde</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="strokeColor">@color/verde</item>
+        <item name="strokeWidth">1.3dp</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style><style name="Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardBackgroundColor">@color/blanco</item>
+    </style><style name="TarjetaMenta" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">@color/menta</item>
+    </style><style name="ShapeAppearance.CiberCuida.Foto" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style><style name="ShapeAppearance.CiberCuida.Tarjeta" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style><style name="Widget.CiberCuida.Nav" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/selector_nav</item>
+        <item name="itemTextColor">@color/selector_nav</item>
+        <item name="backgroundTint">@color/blanco</item>
+        <item name="elevation">0dp</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.CiberCuida.NavIndicador</item>
+        <item name="itemTextAppearanceActive">@style/TextoNavActivo</item>
+        <item name="itemTextAppearanceInactive">@style/TextoNav</item>
+    </style><style name="Widget.CiberCuida.NavIndicador" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/menta</item>
+    </style><style name="TextoNav" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">10.5sp</item>
+    </style><style name="TextoNavActivo" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/instrument_medium</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextoChipMenta" parent="Widget.Material3.Chip.Assist">
+        <item name="android:textAppearance">@style/TextoChip</item>
+        <item name="chipBackgroundColor">@color/menta</item>
+        <item name="chipStrokeColor">@color/borde</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipIconVisible">false</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style></file><file name="backup_rules" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\xml\backup_rules.xml" qualifiers="" type="xml"/><file name="data_extraction_rules" path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\main\res\xml\data_extraction_rules.xml" qualifiers="" type="xml"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\Users\elvio\AndroidStudioProjects\CiberCuidaApp\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"/><mergedItems/></merger>

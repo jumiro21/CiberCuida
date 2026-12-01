@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="negro">#FF000000</color>
+
+    <!-- Paleta tomada del logo y del sitio web de CiberCuida -->
+    <color name="verde">#FF1E854A</color>
+    <color name="verde_oscuro">#FF146B3B</color>
+    <color name="verde_logo">#FF2E9F6B</color>
+    <color name="menta">#FFE9F7EF</color>
+    <color name="menta_fuerte">#FFD6EFE1</color>
+    <color name="tinta">#FF0A1A2F</color>
+    <color name="texto_cuerpo">#FF3C4A45</color>
+    <color name="texto_suave">#FF6B7C76</color>
+    <color name="fondo">#FFF5F8F6</color>
+    <color name="borde">#FFDCE8E2</color>
+    <color name="alerta">#FFC0392B</color>
+    <color name="dorado">#FFF2B01E</color>
+
+    <color name="whatsapp">#FF25D366</color>
+    <color name="facebook">#FF1877F2</color>
+    <color name="instagram">#FFE1306C</color>
+    <color name="tiktok">#FF010101</color>
+
+    <color name="blanco_90">#E6FFFFFF</color>
+    <color name="blanco_15">#26FFFFFF</color>
+</resources>

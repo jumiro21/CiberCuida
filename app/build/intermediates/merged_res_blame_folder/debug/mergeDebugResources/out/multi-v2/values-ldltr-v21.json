@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.cibercuida.app-mergeDebugResources-32:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\elvio\\.gradle\\caches\\9.6.0\\transforms\\465419933167378b0650695f6a34472c\\transformed\\appcompat-1.6.1\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

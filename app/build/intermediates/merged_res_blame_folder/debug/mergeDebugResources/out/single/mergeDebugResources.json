@@ -1,0 +1,334 @@
+[
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_bg_pildora_verde.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/bg_pildora_verde.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/menu_menu_navegacion.xml.flat",
+        "source": "com.cibercuida.app-main-36:/menu/menu_navegacion.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/font_instrument_medium.ttf.flat",
+        "source": "com.cibercuida.app-main-36:/font/instrument_medium.ttf"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_tiktok.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_tiktok.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/font_instrument_regular.ttf.flat",
+        "source": "com.cibercuida.app-main-36:/font/instrument_regular.ttf"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_chevron.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_chevron.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_contacto.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_contacto.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_talleres.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_talleres.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_candado.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_candado.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_bg_hero.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/bg_hero.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_ubicacion.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_ubicacion.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_enlace.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_enlace.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_item_plan.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/item_plan.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_barra_superior.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/barra_superior.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_persona.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_persona.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_item_faq.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/item_faq.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_servicios.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_servicios.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_familia_hero.webp.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/familia_hero.webp"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_instagram.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_instagram.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_enviar.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_enviar.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_carrito.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_carrito.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_bg_pildora_menta.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/bg_pildora_menta.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_facebook.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_facebook.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_nosotros.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_nosotros.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/font_bricolage_semibold.ttf.flat",
+        "source": "com.cibercuida.app-main-36:/font/bricolage_semibold.ttf"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_carrito.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_carrito.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_logo_cibercuida.jpg.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/logo_cibercuida.jpg"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_mas.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_mas.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_alerta.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_alerta.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_telefono_estafa.jpg.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/telefono_estafa.jpg"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_item_carrito.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/item_carrito.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_bg_circulo_menta.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/bg_circulo_menta.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_planes.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_planes.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/color_selector_nav.xml.flat",
+        "source": "com.cibercuida.app-main-36:/color/selector_nav.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_bombilla.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_bombilla.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/xml_data_extraction_rules.xml.flat",
+        "source": "com.cibercuida.app-main-36:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_faq.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_faq.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_dialog_checkout.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/dialog_checkout.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_inicio.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_inicio.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_correo.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_correo.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/layout_fragment_consejos.xml.flat",
+        "source": "com.cibercuida.app-main-36:/layout/fragment_consejos.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_servicios.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_servicios.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_whatsapp.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_whatsapp.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/font_bricolage_extrabold.ttf.flat",
+        "source": "com.cibercuida.app-main-36:/font/bricolage_extrabold.ttf"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_estrella.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_estrella.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/font_bricolage_regular.ttf.flat",
+        "source": "com.cibercuida.app-main-36:/font/bricolage_regular.ttf"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_telefono.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_telefono.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_quitar.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_quitar.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_ayuda.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_ayuda.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_inicio.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_inicio.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_chat.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_chat.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_escudo_lleno.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_escudo_lleno.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_eliminar.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_eliminar.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/xml_backup_rules.xml.flat",
+        "source": "com.cibercuida.app-main-36:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_familia_laptop.jpg.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/familia_laptop.jpg"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_agregar.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_agregar.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_marca.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_marca.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_planes.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_planes.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.cibercuida.app-main-36:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_bg_campo.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/bg_campo.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_reloj.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_reloj.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/font_bricolage_bold.ttf.flat",
+        "source": "com.cibercuida.app-main-36:/font/bricolage_bold.ttf"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_mas.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_mas.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_flecha.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_flecha.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_check.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_grupo.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_grupo.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_bg_pildora_blanca.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/bg_pildora_blanca.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_wifi.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_wifi.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_cerrar.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_cerrar.xml"
+    },
+    {
+        "merged": "com.cibercuida.app-debug-34:/drawable_ic_empresa.xml.flat",
+        "source": "com.cibercuida.app-main-36:/drawable/ic_empresa.xml"
+    }
+]

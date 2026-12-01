@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="28dp">
+
+        <TextView
+            style="@style/TextoEyebrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aprende con nosotros" />
+
+        <TextView
+            style="@style/TextoHero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Talleres de seguridad digital"
+            android:textSize="29sp" />
+
+        <TextView
+            style="@style/TextoCuerpo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Aprende a protegerte en internet con ejemplos reales y lenguaje sencillo. El primer taller de introducción es gratis."
+            android:textSize="15sp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="18dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Personas aprendiendo a usar una computadora"
+                android:scaleType="centerCrop"
+                android:src="@drawable/familia_laptop"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.CiberCuida.Foto" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|start"
+                android:layout_margin="12dp"
+                android:background="@drawable/bg_pildora_verde"
+                android:fontFamily="@font/instrument_medium"
+                android:paddingStart="13dp"
+                android:paddingEnd="13dp"
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:text="PRIMER TALLER GRATIS"
+                android:textColor="@color/blanco"
+                android:textSize="10sp" />
+        </FrameLayout>
+
+        <TextView
+            style="@style/TextoEyebrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Elige el taller ideal para ti" />
+
+        <TextView
+            style="@style/TextoTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Así funciona"
+            android:textSize="22sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_circulo_menta"
+                    android:fontFamily="@font/bricolage_bold"
+                    android:gravity="center"
+                    android:text="01"
+                    android:textColor="@color/verde"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextoSubtitulo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Elige tu taller"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        style="@style/TextoCuerpoChico"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Familia, adultos mayores o negocios: selecciona el taller que mejor se adapta a ti." />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="top"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_circulo_menta"
+                    android:fontFamily="@font/bricolage_bold"
+                    android:gravity="center"
+                    android:text="02"
+                    android:textColor="@color/verde"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextoSubtitulo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Escríbenos por WhatsApp"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        style="@style/TextoCuerpoChico"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Cuéntanos qué necesitas y coordinamos la fecha contigo." />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="top"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_circulo_menta"
+                    android:fontFamily="@font/bricolage_bold"
+                    android:gravity="center"
+                    android:text="03"
+                    android:textColor="@color/verde"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextoSubtitulo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Aprende cerca de ti"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        style="@style/TextoCuerpoChico"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="En tu escuela, iglesia, comunidad o negocio. También en modalidad virtual." />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            style="@style/TextoSubtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="¿Para quién son los talleres?"
+            android:textSize="16sp" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:chipSpacingHorizontal="6dp"
+            app:chipSpacingVertical="2dp">
+
+            <com.google.android.material.chip.Chip
+                style="@style/TextoChipMenta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Familias" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/TextoChipMenta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Adultos mayores" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/TextoChipMenta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Escuelas" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/TextoChipMenta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Iglesias" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/TextoChipMenta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Negocios" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/TarjetaMenta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    style="@style/TextoSubtitulo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="¿Qué se aprende?"
+                    android:textSize="16sp" />
+
+                <TextView
+                    style="@style/TextoCuerpoChico"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• Proteger tus cuentas y contraseñas&#10;• Reconocer mensajes y enlaces falsos&#10;• Cuidar tu información personal y la de tu negocio&#10;• Configurar tus dispositivos de forma segura&#10;• Actuar si ya fuiste víctima de una estafa"
+                    android:textColor="@color/texto_cuerpo" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_taller_whatsapp"
+            style="@style/BotonPrimario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Reservar mi taller gratis"
+            app:icon="@drawable/ic_whatsapp"
+            app:iconSize="20dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_taller_planes"
+            style="@style/BotonSecundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Ver planes y precios" />
+
+        <TextView
+            style="@style/TextoNota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Talleres presenciales en Tegucigalpa o virtuales desde cualquier lugar de Honduras." />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
